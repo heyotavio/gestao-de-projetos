@@ -1,15 +1,19 @@
-# Edenred Project Hub — v0.1
-Portal de gestão de projetos, portfólio, pessoas e capacidade com dados exclusivamente fictícios.
+# Edenred Project Hub — v0.2
+Portal estático de gestão de projetos e portfólio, com dados fictícios.
 
-## Executar (Windows)
-1. Instale Python 3.11 ou 3.12.
-2. Clone o repositório e abra um terminal na pasta.
-3. Execute `python -m pip install -r requirements.txt`.
-4. Execute `python -m streamlit run app.py`.
-5. Abra http://localhost:8501.
+## Publicar
+Em Settings > Pages, selecione Deploy from a branch, main, / (root), Save. URL prevista: https://heyotavio.github.io/gestao-de-projetos/.
 
-## Dados
-Na primeira execução, o aplicativo gera automaticamente `data/mock.xlsx` com 12 projetos, 8 pessoas e 160 apontamentos fictícios. Para recriar a planilha manualmente, execute `python gerar_mock.py`. Use o seletor lateral para importar um Excel atualizado. Preserve as abas Projetos, Pessoas e Horas e seus cabeçalhos. Datas das horas representam o início da semana; progresso é de 0 a 100. ID relaciona horas e projetos. Capacidade é semanal em horas.
+## Arquivos ativos
+- index.html: estrutura
+- style.css: identidade visual
+- app.js: módulos, gráficos e leitura Excel via SheetJS 0.20.3 (CDN)
+- .nojekyll: publicação estática
 
-## Limitações
-Somente leitura, sem autenticação, sem persistência de uploads e sem integração corporativa. Não publique dados reais sem autorização e controles de acesso. Recomenda-se manter o repositório privado.
+Os arquivos Python da versão anterior foram preservados como referência e não são necessários para o site.
+
+## Excel
+O navegador gera um workbook fictício com 12 projetos, 8 pessoas e 160 apontamentos e lê suas abas. Baixe pelo botão Baixar Excel, edite e importe pelo menu lateral. Preserve as abas Projetos, Pessoas e Horas e seus cabeçalhos. As datas de horas representam o início da semana. A importação fica em memória e não altera o repositório. A base fictícia foi regenerada em JavaScript, portanto os valores podem diferir da v0.1.
+
+## Segurança
+Site público, sem autenticação, destinado exclusivamente a dados fictícios. Não utilize dados corporativos reais sem ambiente aprovado. O carregamento inicial depende da CDN do SheetJS.
