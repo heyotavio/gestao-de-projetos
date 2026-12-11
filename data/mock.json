@@ -10,7 +10,8 @@
       "Início": "2026-09-01",
       "Fim": "2026-11-30",
       "Progresso": 45,
-      "Horas planejadas": 157
+      "Horas planejadas": 157,
+      "Etapa": 3
     },
     {
       "ID": "P02",
@@ -22,7 +23,8 @@
       "Início": "2026-09-08",
       "Fim": "2026-12-07",
       "Progresso": 37,
-      "Horas planejadas": 237
+      "Horas planejadas": 237,
+      "Etapa": 2
     },
     {
       "ID": "P03",
@@ -34,7 +36,8 @@
       "Início": "2026-09-15",
       "Fim": "2026-12-14",
       "Progresso": 100,
-      "Horas planejadas": 393
+      "Horas planejadas": 393,
+      "Etapa": 5
     },
     {
       "ID": "P04",
@@ -46,7 +49,8 @@
       "Início": "2026-09-22",
       "Fim": "2026-12-21",
       "Progresso": 0,
-      "Horas planejadas": 199
+      "Horas planejadas": 199,
+      "Etapa": 1
     },
     {
       "ID": "P05",
@@ -58,7 +62,8 @@
       "Início": "2026-09-29",
       "Fim": "2026-12-28",
       "Progresso": 79,
-      "Horas planejadas": 472
+      "Horas planejadas": 472,
+      "Etapa": 4
     },
     {
       "ID": "P06",
@@ -70,7 +75,8 @@
       "Início": "2026-10-06",
       "Fim": "2027-01-04",
       "Progresso": 79,
-      "Horas planejadas": 167
+      "Horas planejadas": 167,
+      "Etapa": 4
     },
     {
       "ID": "P07",
@@ -82,7 +88,8 @@
       "Início": "2026-10-13",
       "Fim": "2027-01-11",
       "Progresso": 100,
-      "Horas planejadas": 388
+      "Horas planejadas": 388,
+      "Etapa": 5
     },
     {
       "ID": "P08",
@@ -94,7 +101,8 @@
       "Início": "2026-10-20",
       "Fim": "2027-01-18",
       "Progresso": 0,
-      "Horas planejadas": 275
+      "Horas planejadas": 275,
+      "Etapa": 1
     },
     {
       "ID": "P09",
@@ -106,7 +114,8 @@
       "Início": "2026-10-27",
       "Fim": "2027-01-25",
       "Progresso": 75,
-      "Horas planejadas": 202
+      "Horas planejadas": 202,
+      "Etapa": 4
     },
     {
       "ID": "P10",
@@ -118,7 +127,8 @@
       "Início": "2026-11-03",
       "Fim": "2027-02-01",
       "Progresso": 21,
-      "Horas planejadas": 452
+      "Horas planejadas": 452,
+      "Etapa": 2
     },
     {
       "ID": "P11",
@@ -130,7 +140,8 @@
       "Início": "2026-11-10",
       "Fim": "2027-02-08",
       "Progresso": 100,
-      "Horas planejadas": 338
+      "Horas planejadas": 338,
+      "Etapa": 5
     },
     {
       "ID": "P12",
@@ -142,7 +153,8 @@
       "Início": "2026-11-17",
       "Fim": "2027-02-15",
       "Progresso": 0,
-      "Horas planejadas": 341
+      "Horas planejadas": 341,
+      "Etapa": 1
     }
   ],
   "Pessoas": [
