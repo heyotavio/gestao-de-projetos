@@ -1,0 +1,1152 @@
+{
+  "Projetos": [
+    {
+      "ID": "P01",
+      "Projeto": "Data Platform",
+      "Portfólio": "Data",
+      "Responsável": "Ana Lima",
+      "Status": "Em andamento",
+      "Prioridade": "Alta",
+      "Início": "2026-09-01",
+      "Fim": "2026-11-30",
+      "Progresso": 45,
+      "Horas planejadas": 157
+    },
+    {
+      "ID": "P02",
+      "Projeto": "Automação de indicadores",
+      "Portfólio": "Analytics",
+      "Responsável": "Bruno Silva",
+      "Status": "Em risco",
+      "Prioridade": "Média",
+      "Início": "2026-09-08",
+      "Fim": "2026-12-07",
+      "Progresso": 37,
+      "Horas planejadas": 237
+    },
+    {
+      "ID": "P03",
+      "Projeto": "AI Enablement",
+      "Portfólio": "AI",
+      "Responsável": "Carla Souza",
+      "Status": "Concluído",
+      "Prioridade": "Baixa",
+      "Início": "2026-09-15",
+      "Fim": "2026-12-14",
+      "Progresso": 100,
+      "Horas planejadas": 393
+    },
+    {
+      "ID": "P04",
+      "Projeto": "Governança de dados",
+      "Portfólio": "Data",
+      "Responsável": "Diego Santos",
+      "Status": "Planejado",
+      "Prioridade": "Alta",
+      "Início": "2026-09-22",
+      "Fim": "2026-12-21",
+      "Progresso": 0,
+      "Horas planejadas": 199
+    },
+    {
+      "ID": "P05",
+      "Projeto": "Fraude e risco",
+      "Portfólio": "Analytics",
+      "Responsável": "Elisa Costa",
+      "Status": "Em andamento",
+      "Prioridade": "Média",
+      "Início": "2026-09-29",
+      "Fim": "2026-12-28",
+      "Progresso": 79,
+      "Horas planejadas": 472
+    },
+    {
+      "ID": "P06",
+      "Projeto": "Mobilidade Analytics",
+      "Portfólio": "AI",
+      "Responsável": "Felipe Rocha",
+      "Status": "Em risco",
+      "Prioridade": "Baixa",
+      "Início": "2026-10-06",
+      "Fim": "2027-01-04",
+      "Progresso": 79,
+      "Horas planejadas": 167
+    },
+    {
+      "ID": "P07",
+      "Projeto": "Qualidade de dados",
+      "Portfólio": "Data",
+      "Responsável": "Gabriela Alves",
+      "Status": "Concluído",
+      "Prioridade": "Alta",
+      "Início": "2026-10-13",
+      "Fim": "2027-01-11",
+      "Progresso": 100,
+      "Horas planejadas": 388
+    },
+    {
+      "ID": "P08",
+      "Projeto": "Migração cloud",
+      "Portfólio": "Analytics",
+      "Responsável": "Hugo Martins",
+      "Status": "Planejado",
+      "Prioridade": "Média",
+      "Início": "2026-10-20",
+      "Fim": "2027-01-18",
+      "Progresso": 0,
+      "Horas planejadas": 275
+    },
+    {
+      "ID": "P09",
+      "Projeto": "Customer Insights",
+      "Portfólio": "AI",
+      "Responsável": "Ana Lima",
+      "Status": "Em andamento",
+      "Prioridade": "Baixa",
+      "Início": "2026-10-27",
+      "Fim": "2027-01-25",
+      "Progresso": 75,
+      "Horas planejadas": 202
+    },
+    {
+      "ID": "P10",
+      "Projeto": "Lakehouse",
+      "Portfólio": "Data",
+      "Responsável": "Bruno Silva",
+      "Status": "Em risco",
+      "Prioridade": "Alta",
+      "Início": "2026-11-03",
+      "Fim": "2027-02-01",
+      "Progresso": 21,
+      "Horas planejadas": 452
+    },
+    {
+      "ID": "P11",
+      "Projeto": "Previsão de demanda",
+      "Portfólio": "Analytics",
+      "Responsável": "Carla Souza",
+      "Status": "Concluído",
+      "Prioridade": "Média",
+      "Início": "2026-11-10",
+      "Fim": "2027-02-08",
+      "Progresso": 100,
+      "Horas planejadas": 338
+    },
+    {
+      "ID": "P12",
+      "Projeto": "Catálogo de dados",
+      "Portfólio": "AI",
+      "Responsável": "Diego Santos",
+      "Status": "Planejado",
+      "Prioridade": "Baixa",
+      "Início": "2026-11-17",
+      "Fim": "2027-02-15",
+      "Progresso": 0,
+      "Horas planejadas": 341
+    }
+  ],
+  "Pessoas": [
+    {
+      "Pessoa": "Ana Lima",
+      "Equipe": "Data Engineering",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Bruno Silva",
+      "Equipe": "Analytics",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Carla Souza",
+      "Equipe": "AI",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Diego Santos",
+      "Equipe": "Data Engineering",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Elisa Costa",
+      "Equipe": "Analytics",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Felipe Rocha",
+      "Equipe": "AI",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Gabriela Alves",
+      "Equipe": "Data Engineering",
+      "Capacidade semanal": 40
+    },
+    {
+      "Pessoa": "Hugo Martins",
+      "Equipe": "Analytics",
+      "Capacidade semanal": 40
+    }
+  ],
+  "Horas": [
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Ana Lima",
+      "ID": "P01",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Ana Lima",
+      "ID": "P02",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Bruno Silva",
+      "ID": "P02",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Bruno Silva",
+      "ID": "P03",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Carla Souza",
+      "ID": "P03",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Carla Souza",
+      "ID": "P05",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Diego Santos",
+      "ID": "P05",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Diego Santos",
+      "ID": "P06",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Elisa Costa",
+      "ID": "P06",
+      "Horas": 16
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Elisa Costa",
+      "ID": "P07",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P07",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P09",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P09",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P10",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Hugo Martins",
+      "ID": "P10",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-09-28",
+      "Pessoa": "Hugo Martins",
+      "ID": "P11",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Ana Lima",
+      "ID": "P02",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Ana Lima",
+      "ID": "P03",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Bruno Silva",
+      "ID": "P03",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Bruno Silva",
+      "ID": "P05",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Carla Souza",
+      "ID": "P05",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Carla Souza",
+      "ID": "P06",
+      "Horas": 9
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Diego Santos",
+      "ID": "P06",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Diego Santos",
+      "ID": "P07",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Elisa Costa",
+      "ID": "P07",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Elisa Costa",
+      "ID": "P09",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P09",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P10",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P10",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P11",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Hugo Martins",
+      "ID": "P11",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-05",
+      "Pessoa": "Hugo Martins",
+      "ID": "P01",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Ana Lima",
+      "ID": "P03",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Ana Lima",
+      "ID": "P05",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Bruno Silva",
+      "ID": "P05",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Bruno Silva",
+      "ID": "P06",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Carla Souza",
+      "ID": "P06",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Carla Souza",
+      "ID": "P07",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Diego Santos",
+      "ID": "P07",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Diego Santos",
+      "ID": "P09",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Elisa Costa",
+      "ID": "P09",
+      "Horas": 16
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Elisa Costa",
+      "ID": "P10",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P10",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P11",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P11",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P01",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Hugo Martins",
+      "ID": "P01",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-10-12",
+      "Pessoa": "Hugo Martins",
+      "ID": "P02",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Ana Lima",
+      "ID": "P05",
+      "Horas": 9
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Ana Lima",
+      "ID": "P06",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Bruno Silva",
+      "ID": "P06",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Bruno Silva",
+      "ID": "P07",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Carla Souza",
+      "ID": "P07",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Carla Souza",
+      "ID": "P09",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Diego Santos",
+      "ID": "P09",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Diego Santos",
+      "ID": "P10",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Elisa Costa",
+      "ID": "P10",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Elisa Costa",
+      "ID": "P11",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P11",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P01",
+      "Horas": 9
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P01",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P02",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Hugo Martins",
+      "ID": "P02",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-10-19",
+      "Pessoa": "Hugo Martins",
+      "ID": "P03",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Ana Lima",
+      "ID": "P06",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Ana Lima",
+      "ID": "P07",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Bruno Silva",
+      "ID": "P07",
+      "Horas": 9
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Bruno Silva",
+      "ID": "P09",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Carla Souza",
+      "ID": "P09",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Carla Souza",
+      "ID": "P10",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Diego Santos",
+      "ID": "P10",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Diego Santos",
+      "ID": "P11",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Elisa Costa",
+      "ID": "P11",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Elisa Costa",
+      "ID": "P01",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P01",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P02",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P02",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P03",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Hugo Martins",
+      "ID": "P03",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-10-26",
+      "Pessoa": "Hugo Martins",
+      "ID": "P05",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Ana Lima",
+      "ID": "P07",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Ana Lima",
+      "ID": "P09",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Bruno Silva",
+      "ID": "P09",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Bruno Silva",
+      "ID": "P10",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Carla Souza",
+      "ID": "P10",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Carla Souza",
+      "ID": "P11",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Diego Santos",
+      "ID": "P11",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Diego Santos",
+      "ID": "P01",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Elisa Costa",
+      "ID": "P01",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Elisa Costa",
+      "ID": "P02",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P02",
+      "Horas": 16
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P03",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P03",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P05",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Hugo Martins",
+      "ID": "P05",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-02",
+      "Pessoa": "Hugo Martins",
+      "ID": "P06",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Ana Lima",
+      "ID": "P09",
+      "Horas": 16
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Ana Lima",
+      "ID": "P10",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Bruno Silva",
+      "ID": "P10",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Bruno Silva",
+      "ID": "P11",
+      "Horas": 9
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Carla Souza",
+      "ID": "P11",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Carla Souza",
+      "ID": "P01",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Diego Santos",
+      "ID": "P01",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Diego Santos",
+      "ID": "P02",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Elisa Costa",
+      "ID": "P02",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Elisa Costa",
+      "ID": "P03",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P03",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P05",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P05",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P06",
+      "Horas": 16
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Hugo Martins",
+      "ID": "P06",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-09",
+      "Pessoa": "Hugo Martins",
+      "ID": "P07",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Ana Lima",
+      "ID": "P10",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Ana Lima",
+      "ID": "P11",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Bruno Silva",
+      "ID": "P11",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Bruno Silva",
+      "ID": "P01",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Carla Souza",
+      "ID": "P01",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Carla Souza",
+      "ID": "P02",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Diego Santos",
+      "ID": "P02",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Diego Santos",
+      "ID": "P03",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Elisa Costa",
+      "ID": "P03",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Elisa Costa",
+      "ID": "P05",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P05",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P06",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P06",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P07",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Hugo Martins",
+      "ID": "P07",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-16",
+      "Pessoa": "Hugo Martins",
+      "ID": "P09",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Ana Lima",
+      "ID": "P11",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Ana Lima",
+      "ID": "P01",
+      "Horas": 13
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Bruno Silva",
+      "ID": "P01",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Bruno Silva",
+      "ID": "P02",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Carla Souza",
+      "ID": "P02",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Carla Souza",
+      "ID": "P03",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Diego Santos",
+      "ID": "P03",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Diego Santos",
+      "ID": "P05",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Elisa Costa",
+      "ID": "P05",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Elisa Costa",
+      "ID": "P06",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P06",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P07",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P07",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P09",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Hugo Martins",
+      "ID": "P09",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-23",
+      "Pessoa": "Hugo Martins",
+      "ID": "P10",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Ana Lima",
+      "ID": "P01",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Ana Lima",
+      "ID": "P02",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Bruno Silva",
+      "ID": "P02",
+      "Horas": 8
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Bruno Silva",
+      "ID": "P03",
+      "Horas": 10
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Carla Souza",
+      "ID": "P03",
+      "Horas": 15
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Carla Souza",
+      "ID": "P05",
+      "Horas": 19
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Diego Santos",
+      "ID": "P05",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Diego Santos",
+      "ID": "P06",
+      "Horas": 18
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Elisa Costa",
+      "ID": "P06",
+      "Horas": 17
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Elisa Costa",
+      "ID": "P07",
+      "Horas": 20
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P07",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Felipe Rocha",
+      "ID": "P09",
+      "Horas": 11
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P09",
+      "Horas": 14
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Gabriela Alves",
+      "ID": "P10",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Hugo Martins",
+      "ID": "P10",
+      "Horas": 12
+    },
+    {
+      "Data": "2026-11-30",
+      "Pessoa": "Hugo Martins",
+      "ID": "P11",
+      "Horas": 15
+    }
+  ]
+}
