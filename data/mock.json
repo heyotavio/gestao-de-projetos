@@ -161,42 +161,42 @@
     {
       "Pessoa": "Ana Lima",
       "Equipe": "Data Engineering",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Bruno Silva",
       "Equipe": "Analytics",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Carla Souza",
       "Equipe": "AI",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Diego Santos",
       "Equipe": "Data Engineering",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Elisa Costa",
       "Equipe": "Analytics",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Felipe Rocha",
       "Equipe": "AI",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Gabriela Alves",
       "Equipe": "Data Engineering",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     },
     {
       "Pessoa": "Hugo Martins",
       "Equipe": "Analytics",
-      "Capacidade semanal": 40
+      "Capacidade mensal": 176
     }
   ],
   "Horas": [],
