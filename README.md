@@ -1,19 +1,14 @@
-# Edenred Project Hub — v0.3
-Portal estático de gestão de projetos e portfólio, com dados fictícios.
+# Laured Project Hub — v0.5
+Portal estático de gestão de projetos e portfólio com dados fictícios.
 
-## Publicar
-Em Settings > Pages, selecione Deploy from a branch, main, / (root), Save. URL prevista: https://heyotavio.github.io/gestao-de-projetos/.
+## Navegação
+- Visão geral: Dashboard e Indicadores.
+- Portfólio: visão consolidada.
+- Projetos: Lista de projetos, Roadmap e Fluxo de projetos.
+- Gestão de pessoas: Colaboradores, Capacidade do time e Apontamento de horas.
 
-## Arquivos ativos
-- index.html: estrutura
-- style.css: identidade visual
-- app.js: módulos, gráficos e leitura Excel via SheetJS 0.20.3 (CDN)
-- .nojekyll: publicação estática
+## Dados
+Fonte única: `data/mock.json`. Edite esse arquivo no repositório para atualizar a base após o deploy. O campo Etapa representa as cinco fases do fluxo. A importação de Excel foi removida; o botão Baixar Excel continua disponível para exportação e depende do SheetJS. Os arquivos Python antigos não são utilizados pelo portal.
 
-Os arquivos Python da versão anterior foram preservados como referência e não são necessários para o site.
-
-## Excel
-A fonte padrão é `data/mock.json`, com 12 projetos, 8 pessoas e 160 apontamentos fictícios. Edite o JSON no repositório para atualizar a base após o deploy. O botão Baixar Excel exporta a base atual; a importação de Excel substitui os dados apenas na sessão do navegador. Preserve os nomes das abas Projetos, Pessoas e Horas e os cabeçalhos.
-
-## Segurança
-Site público, sem autenticação, destinado exclusivamente a dados fictícios. Não utilize dados corporativos reais sem ambiente aprovado. A importação e exportação Excel dependem da CDN do SheetJS; o carregamento do JSON não utiliza essa biblioteca.
+## Publicação
+GitHub Pages: main, / (root). Site público, sem autenticação, somente dados fictícios. Não utilize dados corporativos reais sem ambiente aprovado.
