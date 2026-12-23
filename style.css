@@ -14,3 +14,20 @@
 .bolsao-util{display:flex;align-items:center;justify-content:flex-end;gap:8px}.bolsao-util .track{width:84px;height:8px;flex-shrink:0}.bolsao-util b{min-width:45px;text-align:right}
 select:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:700px){.bolsao-toolbar small{margin-left:0;width:100%}.bolsao-kpis .cards{grid-template-columns:1fr 1fr}.bolsao-kpis .card strong{font-size:20px}.bolsao-kpis .card{padding:12px}}
+
+/* Granularidade global: ano, mês e semana ISO. */
+.period-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;padding:12px 14px;margin:18px 0}
+.period-segment{display:inline-flex;background:#f0f1f3;border-radius:8px;padding:3px;gap:2px}
+.period-segment button{background:transparent;font-size:13px;padding:9px 17px;color:#52525b;font-weight:600}
+.period-segment button.active{background:#fff;color:#b90000;box-shadow:0 1px 3px #0002}
+.period-segment button:focus-visible{outline:2px solid #c90000;outline-offset:2px}
+.period-picker{display:flex;align-items:center;gap:8px;font-weight:600;min-width:0}
+.period-picker select{font-weight:400;max-width:100%}.period-picker label[hidden],.period-picker select[hidden]{display:none}
+#period-help{margin-left:auto}
+.annual.daily{min-width:0}.annual.daily th,.annual.daily td{min-width:74px;white-space:nowrap}
+.annual.daily th:first-child{min-width:190px;white-space:normal}.annual.daily th:last-child,.annual.daily td:last-child{min-width:115px}
+.annual.daily.monthly-days{width:max-content;min-width:100%}.annual.daily.weekly{min-width:790px}
+.day-name{display:block;color:#71717a;font-size:10px;font-weight:500;margin-bottom:3px}
+.annual.daily .weekend{background:#f1f2f4;color:#71717a}.annual.daily .weekend .month-block,.annual.daily .weekend .stage-cell{opacity:.8}
+.annual.daily td:last-child,.annual.daily th:last-child{position:sticky;right:0;z-index:1;background:#fff1f1;box-shadow:-1px 0 0 #e4e4e7}
+@media(max-width:700px){.period-toolbar{align-items:flex-start;gap:10px;padding:10px}.period-segment{width:100%}.period-segment button{flex:1;padding:9px 10px}.period-picker{width:100%;flex-wrap:wrap}.period-picker select{flex:1;min-width:0}#period-help{margin-left:0;width:100%}.annual.daily th:first-child{min-width:130px;max-width:130px}.annual.daily th:last-child,.annual.daily td:last-child{position:static}}
