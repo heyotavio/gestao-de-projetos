@@ -4,3 +4,13 @@
 .subnav{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #dedee3;margin:22px 0 18px}.subnav:empty{display:none}.subnav button{background:transparent;border-radius:7px 7px 0 0;border-bottom:3px solid transparent;color:#52525b;padding:12px 18px;font-weight:600}.subnav button.active{color:#c90000;border-bottom-color:#ff0000;background:#fff}.subnav button:hover{background:#fff0f0}.subnav button:focus-visible{outline:2px solid #ff0000;outline-offset:2px}
 
 .annual{min-width:1050px;font-size:12px}.annual th,.annual td{padding:10px 8px;text-align:right}.annual th:first-child{text-align:left;position:sticky;left:0;z-index:1;background:#f5f6f8;min-width:190px;white-space:normal}.annual td:last-child,.annual th:last-child{background:#fff1f1}.month-block{display:block;background:#ff0000;color:white;border-radius:5px;text-align:center;padding:4px}.stage-cell{display:block;color:white;border-radius:4px;padding:4px;text-align:center}.overload{color:#b91c1c;font-weight:700}.year-note{background:#fff0f0;color:#9c0000;padding:9px 12px;border-radius:8px;font-size:13px;margin:12px 0}
+
+/* Bolsão financeiro */
+.bolsao-toolbar{align-items:center}.bolsao-toolbar label{font-weight:600}.bolsao-toolbar small{margin-left:auto}
+.bolsao-kpis .cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.bolsao-kpis .card{padding:16px}.bolsao-kpis .card strong{font-size:clamp(21px,2.3vw,28px);overflow-wrap:anywhere}
+.bolsao-opening{color:#52525b;margin:0 0 16px;font-size:13px}
+.bolsao-summary td,.bolsao-summary th{text-align:right}.bolsao-summary th:first-child{text-align:left;white-space:nowrap}.bolsao-summary tbody th{color:#27272a;background:#fff}
+.bolsao-util{display:flex;align-items:center;justify-content:flex-end;gap:8px}.bolsao-util .track{width:84px;height:8px;flex-shrink:0}.bolsao-util b{min-width:45px;text-align:right}
+select:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:700px){.bolsao-toolbar small{margin-left:0;width:100%}.bolsao-kpis .cards{grid-template-columns:1fr 1fr}.bolsao-kpis .card strong{font-size:20px}.bolsao-kpis .card{padding:12px}}
